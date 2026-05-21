@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Runtime data
+logs/*.log
+logs/*.log.*
+database/*.db
+database/*.db-journal
+database/*.sqlite
+database/*.sqlite-journal
+config/*.enc
+config/*.key
+config/secret.key
+temp/*
+streams/*/temp/
+ffmpeg/bin/
+ffmpeg/*.zip
+ffmpeg/*.tar.xz
+ffmpeg/*.7z
+
+# Keep folder placeholders
+!logs/.gitkeep
+!database/.gitkeep
+!config/.gitkeep
+!streams/.gitkeep
+!temp/.gitkeep
+!ffmpeg/.gitkeep
